@@ -6,7 +6,7 @@ I build full-stack web and mobile apps, and I enjoy finding and fixing problems 
 
 🔍 **Looking for:** a software or data internship  
 🤖 **Interested in:** AI engineering  
-📫 **Contact:** pavarun.pr@gmail.com
+💼 **LinkedIn:** [Pavarun Promsuwicha](https://www.linkedin.com/in/pavarun-promsuwicha-9bb181419)
 
 ---
 
@@ -48,3 +48,10 @@ I build full-stack web and mobile apps, and I enjoy finding and fixing problems 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+---
+
+## 📜 Certificates
+
+- Cybersecurity Training, 12 hours (Digital Academy Thailand × Kasetsart University), 2025
+- Basic Cybersecurity (NCSA Thailand), 2025
