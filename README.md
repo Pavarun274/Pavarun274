@@ -5,7 +5,7 @@
 I build full-stack web and mobile apps, and I enjoy finding and fixing problems in code. I use AI tools like Claude and Claude Code to learn and build faster.
 
 🔍 **Looking for:** a software or data internship  
-🤖 **Interested in:** AI engineering  
+🤖 **Interested in:** AI engineering and data analytics  
 💼 **LinkedIn:** [Pavarun Promsuwicha](https://www.linkedin.com/in/pavarun-promsuwicha-9bb181419)
 
 ---
