@@ -2,7 +2,7 @@
 
 **Pavarun Promsuwicha** · 3rd-year Digital Science and Technology student at Kasetsart University Sriracha Campus 🇹🇭
 
-I build full-stack web and mobile apps, and I enjoy finding and fixing problems in code. I use AI tools like Claude and Claude Code to learn and build faster.
+I build full-stack web and mobile apps, and I work with data: cleaning it, analyzing it and training machine learning models, like predicting PM2.5 levels across Thailand. I enjoy finding and fixing problems in code, and I use AI tools like Claude and Claude Code to learn and build faster.
 
 🔍 **Looking for:** a software or data internship  
 🤖 **Interested in:** AI engineering and data analytics  
